@@ -104,7 +104,7 @@ footer { border-top: 1px solid var(--border); padding: 28px; text-align: center;
 <main id="content"><div class="wrap">
 <div class="page-eyebrow">MODULE 16 · CAPSTONE PROJECT</div>
 <h1>Capstone — Business Data Analysis</h1>
-<p class="lede">A single sustained project on a messy, real-shaped business dataset of about 5,000 rows. You pick the dataset that fits your major or the field you want to work in, clean it, ask three to five business questions, answer them with code and visualizations, and explain your findings in a 5-minute recorded video. This is the deliverable you will add to your portfolio.</p>
+<p class="lede">A single sustained project on a messy, real-shaped business dataset of about 5,000 rows. You pick the dataset that fits your major or the field you want to work in, clean it, ask three to five business questions, answer them with code and visualizations, and explain your findings in a recorded video of 5 minutes or less. This is the deliverable you will add to your portfolio.</p>
 
 <div class="meta">
 <span class="chip accent">Module 16</span>
@@ -117,8 +117,8 @@ footer { border-top: 1px solid var(--border); padding: 28px; text-align: center;
 </div>
 
 <div class="callout pink">
-<div class="callout-title">Don&rsquo;t forget: you also record a 5-minute video</div>
-<p>There is no in-class presentation. Instead, you record a video of about 5 minutes at home, with your face and your screen both showing, and walk through your most interesting finding and its chart. Upload it to YouTube as <strong>Public</strong> and put the link at the top of your README. Your capstone is not complete without it: a missing video, or one the grader can&rsquo;t open, scores the lowest level on Communication. See the <a href="#video">Video guide</a> below.</p>
+<div class="callout-title">Don&rsquo;t forget: you also record a video (5 minutes max)</div>
+<p>There is no in-class presentation. Instead, you record a video at home, <strong>no longer than 5 minutes</strong>, with your face and your screen both showing, and walk through your most interesting finding and its chart. Upload it to YouTube as <strong>Public</strong> and put the link at the top of your README. Your capstone is not complete without it: a missing video, or one the grader can&rsquo;t open, scores the lowest level on Communication. See the <a href="#video">Video guide</a> below.</p>
 </div>
 
 
@@ -390,7 +390,7 @@ print(df.describe())</pre>
 <tr>
 <td>M16</td>
 <td>Final deliverables + video</td>
-<td>Repo URL in Canvas. The repo holds your script, charts, and PDF report, and its README links your 5-minute video. <em>10% checkpoint — final grade component.</em></td>
+<td>Repo URL in Canvas. The repo holds your script, charts, and PDF report, and its README links your video (5 minutes max). <em>10% checkpoint — final grade component.</em></td>
 </tr>
 </tbody>
 </table>
@@ -417,12 +417,12 @@ print(df.describe())</pre>
   </ul>
 </li>
 <li>
-  <strong>A 5-minute video</strong>, recorded at home (see the <a href="#video">Video guide</a>):
+  <strong>A video of 5 minutes or less</strong>, recorded at home (see the <a href="#video">Video guide</a>):
   <ul>
     <li>Your face and your screen both visible the whole time</li>
     <li>Walk through one finding (not all of them, just the most interesting one) with its chart on screen</li>
     <li>Explain the business implication: what should the company do differently as a result?</li>
-    <li>About 5 minutes; the grader stops watching at 7:00</li>
+    <li><strong>5 minutes maximum</strong>; the grader stops watching at 5:00</li>
     <li>Uploaded to YouTube as <strong>Public</strong> and linked at the top of your README</li>
   </ul>
 </li>
@@ -565,7 +565,7 @@ print("\nCapstone complete. Clean data saved to data/clean_data.csv")</code></pr
 <li>Findings are stated as numbers with context: "Region X drove $Y, which is Z% of total" — never "X seemed to do well"</li>
 <li>The code runs clean from top to bottom on a fresh download of your repo — no hardcoded paths, no missing imports</li>
 <li>The README tells a reader how to run your code in 3–5 lines, including which packages to install</li>
-<li>The video is specific and confident: one finding, one chart, one business recommendation, in about 5 minutes</li>
+<li>The video is specific and confident: one finding, one chart, one business recommendation, in 5 minutes or less</li>
 </ul>
 </div>
 
@@ -594,10 +594,10 @@ print("\nCapstone complete. Clean data saved to data/clean_data.csv")</code></pr
 </ul>
 
 <h2 id="video">Video guide</h2>
-<p>Your video replaces an in-class presentation. Record it at home, with your face and your screen both visible the whole time. Aim for 5 minutes; anywhere from 4 to 6 is fine, and the grader stops watching at 7:00. You do not need slides: share your screen and walk through your script or notebook and your charts. Structure it as follows:</p>
+<p>Your video replaces an in-class presentation. Record it at home, with your face and your screen both visible the whole time. The video can be <strong>no longer than 5 minutes</strong>. The grader stops watching at 5:00, so anything after that doesn&rsquo;t count; aim for about 4&frac12; minutes to leave yourself room. You do not need slides: share your screen and walk through your script or notebook and your charts. Structure it as follows:</p>
 <ol>
 <li><strong>One sentence of context (30 seconds):</strong> "I analyzed about 5,000 [orders, invoices, loans, tickets…] from the [your dataset] data. After cleaning, I had X rows across Y [categories, departments, carriers…]."</li>
-<li><strong>Your most interesting finding (about 3 minutes):</strong> State the question. Show the chart. Read the key number. Explain what it means for the business. What should leadership do differently as a result?</li>
+<li><strong>Your most interesting finding (about 2&frac12; minutes):</strong> State the question. Show the chart. Read the key number. Explain what it means for the business. What should leadership do differently as a result?</li>
 <li><strong>One other finding (about 1 minute):</strong> A short version of the same structure.</li>
 <li><strong>One thing you would do next (30 seconds):</strong> If you had more time or more data, what analysis would you run?</li>
 </ol>
@@ -631,7 +631,7 @@ print("\nCapstone complete. Clean data saved to data/clean_data.csv")</code></pr
 <li><strong>Code clarity</strong> — structure, comments, runs without errors, cleaning documented</li>
 <li><strong>Visualizations</strong> — labeled, appropriate chart types, saved as PNGs, professional appearance</li>
 <li><strong>Insight quality</strong> — questions are genuinely interesting, findings are stated as numbers, interpretations are correct</li>
-<li><strong>Communication</strong> — written report is clear, the 5-minute video is specific and confident, README enables reproduction</li>
+<li><strong>Communication</strong> — written report is clear, the video (5 minutes max) is specific and confident, README enables reproduction</li>
 </ul>
 
 
